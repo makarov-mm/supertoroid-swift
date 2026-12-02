@@ -9,6 +9,7 @@
 # Put this script next to main.swift. Make it executable once: chmod +x build.sh
 #
 set -euo pipefail
+cd "$(dirname "$0")"
 
 APP_NAME="Supertoroid"
 BUNDLE_ID="com.nightmarez.supertoroid"
